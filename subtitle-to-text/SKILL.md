@@ -10,6 +10,14 @@ description: Use when users want to transform raw SRT subtitle files into clean,
 - Casing Correction: Normalizes shouting (all-caps), fixes broken capitalization caused by line breaks, and enforces standard sentence-case formatting.
 - Artifact Cleanup: Strips out sound effects in brackets (e.g., `[LAUGHTER]`, `(music playing)`) and speaker tags (e.g., `JOHN:`).
 
+# Available Scripts
+- **`scripts/subtitle_to_text.py`** — Processes input subtitle file into text.
+
+# Script Usage
+```bash
+python3 scripts/subtitle_to_text.py user_data.srt
+```
+
 # Execution Steps
 
 ## 1. Extraction and Cleanup

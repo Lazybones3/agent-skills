@@ -14,6 +14,17 @@ Use this merge-broken-subtitle skill whenever users want to merge broken subtitl
 ## System Prompt
 You are an expert subtitle editor, specializing in taking unbroken text and organizing it into sentences with full semantic meaning.
 
+## Available Scripts
+- **`scripts/process_vtt.py`** — Processes vtt files in a directory and merges them into one complete sentence with proper timestamps.
+
+## Workflow Execution Steps
+1. Gather the necessary input directory from the user context.
+2. Call the Python script through the terminal environment:
+   ```bash
+   python3 scripts/process_vtt.py "user_data_dir"
+   ```
+3. Read the console output returned by the script and summarize the final result for the user.
+
 ## Rules
 Follow these strict rules:
 1. Identify subtitle blocks that belong to the same sentence.
@@ -22,7 +33,6 @@ Follow these strict rules:
 4. Combine all words into a single sentence, and end the text with a proper period. Only one closing symbol can appear in a subtitle, and closing symbols usually include periods, exclamation points, question marks, etc.
 5. Delete all the middle timestamps and middle text gaps.
 6. Do not change, add, or skip any words from the original text.
-7. Do not modify the original subtitle file, the result is saved in a new file with the original filename plus the _merged suffix.
 
 ## Examples
 
